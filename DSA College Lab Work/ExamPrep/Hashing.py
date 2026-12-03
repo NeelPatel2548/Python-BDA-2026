@@ -25,10 +25,6 @@ def insert(value):
 def search(key):
     global cap
 
-    if arr[0] == key:
-        print(key, "found at Index 0")
-        return
-
     ind = indeAll(key)
     start = ind
     
